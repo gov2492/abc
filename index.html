@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChatWave - WhatsApp-style Clone</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <header class="sidebar-header">
+          <div class="avatar me">CW</div>
+          <div class="actions">
+            <button aria-label="Status">◔</button>
+            <button aria-label="New Chat">✉</button>
+            <button aria-label="Menu">⋮</button>
+          </div>
+        </header>
+
+        <div class="search-box">
+          <input type="text" id="search" placeholder="Search or start new chat" />
+        </div>
+
+        <ul class="chat-list" id="chatList"></ul>
+      </aside>
+
+      <main class="chat-panel">
+        <header class="chat-header">
+          <div class="avatar" id="activeAvatar">AR</div>
+          <div class="chat-title-wrap">
+            <h2 id="activeName">Arjun Rao</h2>
+            <p id="activeStatus">online</p>
+          </div>
+          <div class="chat-tools">
+            <button aria-label="Search">⌕</button>
+            <button aria-label="Attach">📎</button>
+            <button aria-label="More">⋮</button>
+          </div>
+        </header>
+
+        <section class="messages" id="messages"></section>
+
+        <form class="composer" id="composer">
+          <button type="button" aria-label="Emoji">☺</button>
+          <button type="button" aria-label="Attachment">＋</button>
+          <input type="text" id="messageInput" placeholder="Type a message" autocomplete="off" />
+          <button type="submit" class="send">Send</button>
+        </form>
+      </main>
+    </div>
+
+    <template id="messageTemplate">
+      <article class="message-row">
+        <div class="bubble"></div>
+      </article>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
